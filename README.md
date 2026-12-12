@@ -1,5 +1,10 @@
 [![hacs_badge](https://img.shields.io/badge/HACS-Custom-41BDF5.svg)](https://github.com/hacs/integration)
 
+> [!WARNING]
+> **Projet archivé — Ce projet n'est plus maintenu.**
+>
+> Cette intégration reste disponible en l'état, mais aucun correctif, aucune fonctionnalité nouvelle ni aucune assistance ne seront apportés.
+
 # Intégration Aldes T.One via AldesConnect pour Home Assistant
 
 Cette intégration permet d'ajouter le produit Aldes T.One à Home Assistant via le cloud. Vous devez disposer de la box AldesConnect, connectée à l'appareil, configurée et fonctionnelle dans l'application mobile AldesConnect.
